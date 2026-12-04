@@ -2,6 +2,8 @@
 
 A security-engineering project that collects failed-login telemetry, enriches source IP addresses with threat intelligence, and produces a structured output for triage.
 
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https://github.com/kittykrat/log-enrichment-lab&label=VISITORS&countColor=%23263759)
+
 ## Workflow
 
 1. **PowerShell** — Read Windows Security Event ID `4625` and export source IP addresses to `suspect_ips.txt`.
